@@ -26,3 +26,15 @@ jobs:
           # This part is also where you can pass other options, for example:
           prettier_options: --write src --check
           only_changed: True
+
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: corepack yarn@1.22.22 install --frozen-lockfile --ignore-scripts --non-interactive
+      - run: corepack yarn@1.22.22 build
