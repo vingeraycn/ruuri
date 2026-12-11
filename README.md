@@ -116,6 +116,7 @@ import { useRef } from 'react';
 ```
 
 - Use `getItemProps` and `getItemContentProps` to set container properties if you need it.
+
 ```tsx
 
 ...
@@ -149,6 +150,17 @@ const data: T[] = []
 - [With React 16.8](https://codesandbox.io/s/react-16-8-sxds98)
 - [With React 17](https://codesandbox.io/s/ruuri-on-react17-pf1px5)
 - [Drag between different containers](https://codesandbox.io/s/drag-between-grids-vxmu62)
+
+## Development
+
+Use Node.js 22.12 or later in the 22.x line, as selected by `.nvmrc`. This is a requirement for building the repository, not for consuming Ruuri.
+
+```sh
+nvm install
+nvm use
+corepack yarn@1.22.22 install --frozen-lockfile --ignore-scripts
+corepack yarn@1.22.22 build
+```
 
 ## License
 
